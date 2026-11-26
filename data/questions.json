@@ -52623,6 +52623,742 @@
           "url": "https://www.msdmanuals.com/professional/multimedia/table/oral-hypnotics-in-common-use"
         }
       ]
+    },
+    {
+      "id": "micro-strongyloides-hyperinfection-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Gastrointestinal",
+      "topic": "Strongyloides stercoralis: hyperinfection",
+      "difficulty": 2,
+      "stem": "A 58-year-old man is admitted with 5 days of abdominal pain, diarrhea, cough, and wheezing. He grew up in rural Ecuador and moved to the United States 30 years ago. Three weeks ago, he began high-dose prednisone for a flare of COPD. His temperature is 38.6°C (101.5°F). Chest x-ray shows patchy bilateral infiltrates. Blood cultures grow Escherichia coli. Sputum microscopy shows filariform larvae.",
+      "leadIn": "Which of the following best explains how this patient's parasite burden increased so much decades after he left the endemic area?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Encystment of larvae in striated muscle"
+        },
+        {
+          "id": "b",
+          "text": "Reactivation of dormant liver-stage forms"
+        },
+        {
+          "id": "c",
+          "text": "Larvae becoming infective inside the bowel"
+        },
+        {
+          "id": "d",
+          "text": "Ingestion of eggs from contaminated soil"
+        },
+        {
+          "id": "e",
+          "text": "Release of eggs from a ruptured hepatic cyst"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Answer: autoinfection. Why: in Strongyloides stercoralis, rhabditiform larvae can molt into infective filariform (L3) larvae inside the gut. They then re-enter the body through the bowel wall or perianal skin, so the infection can persist for decades without new exposure. Corticosteroids (and HTLV-1 infection) let this cycle amplify into hyperinfection and dissemination. Larvae carry gut bacteria into the blood, which explains the gram-negative bacteremia. Larvae in sputum confirm lung migration. Ivermectin is the treatment of choice. Trap: Strongyloides is diagnosed by finding larvae, not eggs, in stool or sputum, unlike most intestinal roundworms.",
+      "whyWrong": {
+        "a": "Encystment in striated muscle (nurse cells) is the tissue stage of Trichinella spiralis, acquired from undercooked meat. It does not multiply inside the host.",
+        "b": "Dormant liver-stage forms (hypnozoites) belong to Plasmodium vivax and P. ovale and cause malaria relapse, not lung and gut larvae.",
+        "d": "Strongyloides infects through skin contact with soil, not by swallowing eggs. A new exposure is also unlikely after 30 years in the United States.",
+        "e": "Hydatid cysts belong to Echinococcus granulosus. Rupture causes anaphylaxis or new cysts, not larvae in sputum with gram-negative bacteremia."
+      },
+      "sources": [
+        {
+          "title": "Krolewiecki A, Nutman TB. Strongyloidiasis: A Neglected Tropical Disease. Infect Dis Clin North Am 2019 (PubMed 30712758)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712758/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 20 Strongyloides stercoralis, pp. 232-236"
+        }
+      ]
+    },
+    {
+      "id": "micro-naegleria-pam-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Nervous System & Special Senses",
+      "topic": "Naegleria fowleri: primary amebic meningoencephalitis",
+      "difficulty": 1,
+      "stem": "A 14-year-old boy is brought to the emergency department in July with 2 days of severe headache, fever, vomiting, and an altered sense of smell. Six days ago, he went swimming and diving in a warm freshwater lake. He is confused and has nuchal rigidity. CSF shows a neutrophil-predominant pleocytosis, low glucose, and high protein. Gram stain shows no organisms. A wet mount of the CSF shows motile trophozoites.",
+      "leadIn": "This organism most likely reached the central nervous system by which of the following routes?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hematogenous spread from the lungs"
+        },
+        {
+          "id": "b",
+          "text": "Retrograde travel along the facial nerve"
+        },
+        {
+          "id": "c",
+          "text": "Direct extension from the middle ear"
+        },
+        {
+          "id": "d",
+          "text": "Through the cribriform plate"
+        },
+        {
+          "id": "e",
+          "text": "Spread along the trigeminal ganglion"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Answer: through the cribriform plate. Why: Naegleria fowleri lives in warm fresh water. When water is forced into the nose, trophozoites invade the olfactory mucosa and travel along the olfactory nerves through the cribriform plate to the brain. The result is primary amebic meningoencephalitis, which kills more than 95% of patients within days. Early loss or change of smell fits olfactory involvement. Trap: the CSF looks like bacterial meningitis (neutrophils, low glucose), but the Gram stain is negative and a wet mount shows motile amebae.",
+      "whyWrong": {
+        "a": "Blood-borne spread from the lungs or skin is the route of Acanthamoeba and Balamuthia, which cause a slower granulomatous encephalitis, often in immunocompromised people.",
+        "b": "Retrograde travel along a nerve to the brain is typical of rabies virus, not N. fowleri.",
+        "c": "Direct extension from the middle ear causes bacterial brain abscess, not amebic meningoencephalitis after freshwater swimming.",
+        "e": "Herpes simplex virus lies latent in the trigeminal ganglion. N. fowleri does not use this route."
+      },
+      "sources": [
+        {
+          "title": "Jahangeer M et al. Naegleria fowleri: sources of infection, pathophysiology, diagnosis, and management; a review. Clin Exp Pharmacol Physiol 2020 (PubMed 31612525)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31612525/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 14 Other Protozoa (Naegleria fowleri), pp. 173-174"
+        }
+      ]
+    },
+    {
+      "id": "micro-cryptosporidium-aids-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Gastrointestinal",
+      "topic": "Cryptosporidium: diarrhea in AIDS",
+      "difficulty": 1,
+      "stem": "A 34-year-old man comes to the physician because of 6 weeks of profuse watery diarrhea and a 7-kg (15-lb) weight loss. He has HIV infection and stopped antiretroviral therapy a year ago. His CD4+ T-lymphocyte count is 60/mm³. Stool shows no blood or leukocytes. Routine stool cultures are negative.",
+      "leadIn": "Which of the following findings on stool examination is most likely?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trophozoites with two nuclei and a ventral disk"
+        },
+        {
+          "id": "b",
+          "text": "Small acid-fast oocysts"
+        },
+        {
+          "id": "c",
+          "text": "Trophozoites containing ingested red blood cells"
+        },
+        {
+          "id": "d",
+          "text": "Eggs with a lateral spine"
+        },
+        {
+          "id": "e",
+          "text": "Rhabditiform larvae"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Answer: small acid-fast oocysts of Cryptosporidium. Why: Cryptosporidium infects the small-bowel epithelium and causes watery, non-bloody diarrhea. In healthy people it resolves in about 2 weeks. In AIDS with a low CD4 count it becomes chronic and severe. Oocysts stain with a modified acid-fast stain. Stool antigen tests and PCR are also used. Trap: nitazoxanide works in immunocompetent patients but works poorly in AIDS; restoring immunity with antiretroviral therapy is what clears the infection.",
+      "whyWrong": {
+        "a": "Two nuclei and a ventral disk describe Giardia lamblia trophozoites. Giardia causes fatty, foul-smelling diarrhea, and it is not acid-fast.",
+        "c": "Trophozoites that ingest red cells are Entamoeba histolytica, which causes bloody diarrhea and liver abscess.",
+        "d": "Eggs with a lateral spine are Schistosoma mansoni, which causes intestinal and liver disease, not chronic watery diarrhea in AIDS.",
+        "e": "Rhabditiform larvae in stool point to Strongyloides stercoralis, which is linked to hyperinfection with steroids and HTLV-1, not to this picture."
+      },
+      "sources": [
+        {
+          "title": "Custodio H. Protozoan Parasites. Pediatr Rev 2016 (PubMed 26834225)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26834225/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 10 Cryptosporidium parvum, pp. 123-128"
+        }
+      ]
+    },
+    {
+      "id": "micro-giardia-iga-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Gastrointestinal",
+      "topic": "Giardia lamblia: malabsorption and IgA deficiency",
+      "difficulty": 2,
+      "stem": "A 26-year-old woman comes to the physician because of 3 weeks of bloating, flatulence, and greasy, foul-smelling stools that float. Her symptoms began 1 week after a camping trip where she drank stream water. She has had recurrent sinus infections since childhood, and she had a severe reaction during a blood transfusion 2 years ago. Stool microscopy shows pear-shaped trophozoites.",
+      "leadIn": "A deficiency of which of the following most likely increased this patient's risk of chronic infection with this organism?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Secretory IgA"
+        },
+        {
+          "id": "b",
+          "text": "Complement C5-C9"
+        },
+        {
+          "id": "c",
+          "text": "NADPH oxidase"
+        },
+        {
+          "id": "d",
+          "text": "Interferon-γ receptor"
+        },
+        {
+          "id": "e",
+          "text": "CD40 ligand"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Answer: secretory IgA. Why: Giardia lamblia trophozoites attach to the small-bowel lining with a ventral disk. They do not invade, but they damage the brush border and cause fat malabsorption (steatorrhea). IgA in the gut lumen helps clear the parasite. Selective IgA deficiency (recurrent sinus and lung infections, anaphylaxis to blood products from anti-IgA antibodies) and other antibody deficiencies predispose to chronic giardiasis. Treatment is metronidazole or tinidazole. Trap: the stool has no blood, because Giardia does not invade the mucosa.",
+      "whyWrong": {
+        "b": "Terminal complement (C5-C9) deficiency causes recurrent Neisseria infections, not chronic giardiasis.",
+        "c": "NADPH oxidase deficiency (chronic granulomatous disease) causes infections with catalase-positive bacteria and fungi.",
+        "d": "Interferon-γ receptor defects cause disseminated mycobacterial and Salmonella infections.",
+        "e": "CD40 ligand deficiency causes hyper-IgM syndrome. It can include Cryptosporidium infection, but the transfusion reaction and sinus infections here point to IgA deficiency."
+      },
+      "sources": [
+        {
+          "title": "Custodio H. Protozoan Parasites. Pediatr Rev 2016 (PubMed 26834225)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26834225/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 1 Giardia lamblia, pp. 13-16"
+        }
+      ]
+    },
+    {
+      "id": "micro-toxoplasma-congenital-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Nervous System & Special Senses",
+      "topic": "Toxoplasma gondii: congenital infection",
+      "difficulty": 1,
+      "stem": "A 2-day-old boy is evaluated because his head circumference is above the 99th percentile. He was born at term. During pregnancy, his mother had a mild flu-like illness with swollen cervical lymph nodes. She has two cats and works in her garden. Funduscopic examination shows yellow-white retinal scars. CT of the head shows enlarged ventricles and scattered calcifications throughout the brain parenchyma.",
+      "leadIn": "The mother was most likely infected by which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ingesting oocysts from cat feces"
+        },
+        {
+          "id": "b",
+          "text": "A bite from an infected sand fly"
+        },
+        {
+          "id": "c",
+          "text": "Swallowing eggs passed in dog feces"
+        },
+        {
+          "id": "d",
+          "text": "Inhaling spores from bird droppings"
+        },
+        {
+          "id": "e",
+          "text": "Contact with rodent urine"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Answer: oocysts from cat feces. Why: cats are the definitive host of Toxoplasma gondii and shed oocysts in their feces. People are infected by swallowing oocysts (from litter boxes or soil) or tissue cysts in undercooked meat. A first infection during pregnancy can cross the placenta. The classic triad is chorioretinitis, hydrocephalus, and diffuse intracranial calcifications. Trap: most infected newborns look normal at birth and develop eye disease later, so congenital infection can be missed.",
+      "whyWrong": {
+        "b": "Sand flies transmit Leishmania, which causes skin ulcers or visceral disease, not congenital chorioretinitis.",
+        "c": "Swallowing dog-feces eggs transmits Echinococcus granulosus (hydatid cysts) or Toxocara (larva migrans).",
+        "d": "Bird and bat droppings transmit Histoplasma and Cryptococcus spores, which are fungi.",
+        "e": "Rodent urine transmits Leptospira and hantavirus."
+      },
+      "sources": [
+        {
+          "title": "Bollani L et al. Congenital Toxoplasmosis: The State of the Art. Front Pediatr 2022 (PubMed 35874584)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35874584/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 11 Toxoplasma gondii, pp. 133-139"
+        }
+      ]
+    },
+    {
+      "id": "micro-visceral-leishmaniasis-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Blood & Lymphoreticular",
+      "topic": "Visceral leishmaniasis (kala-azar)",
+      "difficulty": 2,
+      "stem": "A 30-year-old man comes to the physician because of 3 months of fever, weight loss, and fatigue. He returned 5 months ago from a year of aid work in Sudan. His temperature is 38.9°C (102°F). The spleen is palpable 10 cm below the left costal margin, and the liver is enlarged. Hemoglobin is 8.1 g/dL, leukocytes 2,300/mm³, and platelets 70,000/mm³. Serum total protein is high because of polyclonal hypergammaglobulinemia.",
+      "leadIn": "A bone marrow aspirate is most likely to show which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Banana-shaped gametocytes in red blood cells"
+        },
+        {
+          "id": "b",
+          "text": "Yeast forms inside macrophages that stain with mucicarmine"
+        },
+        {
+          "id": "c",
+          "text": "Intracellular amastigotes within macrophages"
+        },
+        {
+          "id": "d",
+          "text": "Tetrad (Maltese cross) forms in red blood cells"
+        },
+        {
+          "id": "e",
+          "text": "Sheathed microfilariae in the blood"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Answer: amastigotes inside macrophages. Why: visceral leishmaniasis (kala-azar) is caused by Leishmania donovani and L. infantum and spread by sand flies. Promastigotes from the fly are taken up by macrophages and become amastigotes, which multiply inside them. Spread through the macrophage system of the spleen, liver, and bone marrow causes massive splenomegaly, pancytopenia, fever, and high globulin levels. Liposomal amphotericin B is a standard treatment. Trap: malaria also causes fever and splenomegaly after travel, but its parasites are in red cells, not macrophages.",
+      "whyWrong": {
+        "a": "Banana-shaped gametocytes are Plasmodium falciparum, seen in red cells on a blood smear.",
+        "b": "Mucicarmine stains the capsule of Cryptococcus. Small yeast inside macrophages would suggest Histoplasma, which is a fungus without the kinetoplast of Leishmania.",
+        "d": "Maltese cross tetrads in red cells are Babesia, a tick-borne parasite found in the northeastern United States.",
+        "e": "Sheathed microfilariae in blood are Wuchereria bancrofti or Brugia, which cause lymphatic filariasis, not pancytopenia."
+      },
+      "sources": [
+        {
+          "title": "Zanelli M et al. Visceral Leishmaniasis Associated with B-Cell Chronic Lymphocytic Leukemia: Report of a Case and Review of the Literature. Life (Basel) 2022 (PubMed 35207473)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35207473/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 2 Introduction to Leishmania, p. 23, and ch. 5 Visceral Leishmaniasis, p. 50"
+        }
+      ]
+    },
+    {
+      "id": "micro-african-trypanosomiasis-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Nervous System & Special Senses",
+      "topic": "African trypanosomiasis: antigenic variation",
+      "difficulty": 2,
+      "stem": "A 40-year-old man from a rural village in the Democratic Republic of the Congo has had recurring bouts of fever for 4 months. Each bout lasts about a week and then subsides. Over the past month, he has become sleepy during the day and restless at night. Examination shows enlarged, nontender lymph nodes in the posterior cervical triangle. A blood smear taken during a fever shows extracellular flagellated protozoa.",
+      "leadIn": "The recurring waves of fever in this patient are best explained by which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Synchronized rupture of infected red blood cells"
+        },
+        {
+          "id": "b",
+          "text": "Switching of its surface glycoprotein"
+        },
+        {
+          "id": "c",
+          "text": "Release of microfilariae from adult worms"
+        },
+        {
+          "id": "d",
+          "text": "Reactivation of dormant liver-stage forms"
+        },
+        {
+          "id": "e",
+          "text": "Periodic rupture of tissue cysts in muscle"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Answer: antigenic variation of the variant surface glycoprotein (VSG). Why: Trypanosoma brucei gambiense and rhodesiense, spread by the tsetse fly, cause African sleeping sickness. A dense VSG coat covers each parasite. The host makes antibodies that clear most parasites, but some have switched to a new VSG and grow into the next wave. Each wave causes a bout of fever. Later the parasites invade the brain, causing a reversed sleep pattern. Posterior cervical lymph node enlargement is the Winterbottom sign. Trap: fevers that cycle every 48 or 72 hours are malaria, from synchronized red cell rupture.",
+      "whyWrong": {
+        "a": "Synchronized red cell rupture causes the 48- or 72-hour fevers of malaria. Trypanosomes live free in the blood, outside red cells.",
+        "c": "Microfilariae come from filarial worms such as Wuchereria and Loa loa. These are helminths, not flagellated protozoa.",
+        "d": "Dormant liver forms (hypnozoites) cause relapses of Plasmodium vivax and P. ovale.",
+        "e": "Tissue cysts in muscle belong to Toxoplasma and Trichinella. They do not cause cyclic waves of parasites in the blood."
+      },
+      "sources": [
+        {
+          "title": "Pays E, Radwanska M, Magez S. The Pathogenesis of African Trypanosomiasis. Annu Rev Pathol 2023 (PubMed 36055769)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36055769/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 6 African Trypanosomiasis, pp. 57-61"
+        }
+      ]
+    },
+    {
+      "id": "micro-trichinella-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Musculoskeletal",
+      "topic": "Trichinella spiralis: trichinellosis",
+      "difficulty": 1,
+      "stem": "A 45-year-old man comes to the physician because of 1 week of severe muscle pain, fever, and swelling around both eyes. Three weeks ago, he had several days of diarrhea and abdominal cramps. One month ago, he ate homemade sausage made from a wild boar he had hunted. Examination shows bilateral periorbital edema and splinter hemorrhages under the fingernails. Leukocyte count shows 35% eosinophils. Serum creatine kinase is elevated.",
+      "leadIn": "A biopsy of the deltoid muscle is most likely to show which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cysticerci with an invaginated scolex"
+        },
+        {
+          "id": "b",
+          "text": "Pseudocysts filled with bradyzoites"
+        },
+        {
+          "id": "c",
+          "text": "Amastigotes in cardiac and skeletal myocytes"
+        },
+        {
+          "id": "d",
+          "text": "Hydatid sand with protoscolices"
+        },
+        {
+          "id": "e",
+          "text": "Coiled larvae within modified muscle cells"
+        }
+      ],
+      "answer": "e",
+      "explanation": "Answer: coiled larvae inside muscle cells (nurse cells). Why: Trichinella spiralis is acquired by eating undercooked meat from pigs, wild boar, bear, or horses. Larvae mature into adults in the small intestine, which causes the early diarrhea. Newborn larvae then travel through the blood and enter striated muscle cells. Each infected cell is remodeled into a nurse cell that houses one coiled larva. Muscle invasion causes myalgia, high CK, fever, periorbital edema, splinter hemorrhages, and marked eosinophilia. Trap: Taenia solium also comes from pork and forms cysts in muscle, but it does not cause this acute febrile myositis with periorbital edema.",
+      "whyWrong": {
+        "a": "Cysticerci with a scolex are Taenia solium larvae, acquired by swallowing eggs, which most often cause seizures from neurocysticercosis.",
+        "b": "Bradyzoite tissue cysts are Toxoplasma gondii, which rarely causes myositis with this degree of eosinophilia.",
+        "c": "Amastigotes in heart muscle are Trypanosoma cruzi (Chagas disease), spread by triatomine bugs in Latin America.",
+        "d": "Hydatid sand comes from Echinococcus cysts, which form mainly in the liver and lung, not skeletal muscle."
+      },
+      "sources": [
+        {
+          "title": "Troiano G, Nante N. Human Trichinellosis in Italy: an epidemiological review since 1989. J Prev Med Hyg 2019 (PubMed 31312735)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31312735/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 21 Trichinella spiralis, pp. 244-248"
+        }
+      ]
+    },
+    {
+      "id": "pharm-ivermectin-onchocerciasis-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Pharmacology",
+      "system": "Nervous System & Special Senses",
+      "topic": "Onchocerciasis: ivermectin mechanism",
+      "difficulty": 2,
+      "stem": "A 35-year-old woman from a village near a fast-flowing river in Ghana comes to a clinic because of intense itching for 2 years and worsening vision. Examination shows thickened, depigmented skin on the shins and firm, nontender nodules over the iliac crest. Slit-lamp examination shows corneal opacities and motile worms in the anterior chamber. Skin snips show microfilariae. She is treated with a drug that is also used for Strongyloides infection and scabies.",
+      "leadIn": "This drug most likely acts by which of the following mechanisms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Binding β-tubulin and blocking microtubule assembly"
+        },
+        {
+          "id": "b",
+          "text": "Increasing calcium permeability of the worm tegument"
+        },
+        {
+          "id": "c",
+          "text": "Acting as a depolarizing nicotinic receptor agonist"
+        },
+        {
+          "id": "d",
+          "text": "Activating glutamate-gated chloride channels"
+        },
+        {
+          "id": "e",
+          "text": "Inhibiting heme polymerization in the food vacuole"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Answer: activation of glutamate-gated chloride channels. Why: the patient has onchocerciasis (river blindness), caused by Onchocerca volvulus and spread by black flies that breed near fast rivers. Ivermectin is the drug of choice. It opens glutamate-gated chloride channels in nematode nerve and muscle cells. Chloride influx hyperpolarizes the cells and causes flaccid paralysis of microfilariae. It also stops the adult females from releasing new microfilariae. Mammals lack these channels, which explains the drug's safety. Trap: ivermectin does not kill the adult worms, so treatment is repeated. Doxycycline kills the worm's Wolbachia bacteria and can shorten the adults' lives.",
+      "whyWrong": {
+        "a": "Binding β-tubulin is the mechanism of albendazole and mebendazole, used for many intestinal worms, cysticercosis, and hydatid disease.",
+        "b": "Raising calcium permeability of the tegument is the mechanism of praziquantel, used for tapeworms and flukes such as schistosomes.",
+        "c": "A depolarizing nicotinic agonist describes pyrantel pamoate, which causes spastic paralysis of intestinal worms such as pinworm.",
+        "e": "Blocking heme polymerization is how chloroquine kills malaria parasites."
+      },
+      "sources": [
+        {
+          "title": "Laing R, Gillan V, Devaney E. Ivermectin - Old Drug, New Tricks? Trends Parasitol 2017 (PubMed 28285851)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28285851/"
+        },
+        {
+          "title": "Enk CD. Onchocerciasis - river blindness. Clin Dermatol 2006 (PubMed 16714198)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16714198/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 23 Onchocerca volvulus, pp. 265-271"
+        }
+      ]
+    },
+    {
+      "id": "path-clonorchis-cholangiocarcinoma-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Pathology",
+      "system": "Gastrointestinal",
+      "topic": "Clonorchis sinensis: cholangiocarcinoma",
+      "difficulty": 1,
+      "stem": "A 62-year-old man from southern China comes to the physician because of 2 months of painless jaundice, itching, and a 6-kg (13-lb) weight loss. He has eaten raw freshwater fish dishes all his life. Serum direct bilirubin and alkaline phosphatase are elevated. CT of the abdomen shows dilated intrahepatic bile ducts and a mass at the liver hilum. Years ago, stool examination showed small operculated eggs.",
+      "leadIn": "This patient's mass most likely arose from which of the following cells?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hepatocytes"
+        },
+        {
+          "id": "b",
+          "text": "Bile duct epithelial cells"
+        },
+        {
+          "id": "c",
+          "text": "Gallbladder smooth muscle cells"
+        },
+        {
+          "id": "d",
+          "text": "Pancreatic acinar cells"
+        },
+        {
+          "id": "e",
+          "text": "Hepatic stellate cells"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Answer: bile duct epithelium (cholangiocarcinoma). Why: Clonorchis sinensis, the Chinese liver fluke, is acquired by eating raw or undercooked freshwater fish. The adult flukes live in the intrahepatic bile ducts for years. Chronic inflammation, scarring, and epithelial proliferation make C. sinensis a Group 1 carcinogen for cholangiocarcinoma, a tumor of the bile duct lining. A related fluke, Opisthorchis viverrini, carries the same risk in Southeast Asia. Treatment of the infection is praziquantel. Trap: hepatocellular carcinoma is linked to hepatitis B, hepatitis C, and aflatoxin, not to liver flukes.",
+      "whyWrong": {
+        "a": "Hepatocytes give rise to hepatocellular carcinoma, which is linked to hepatitis B and C, cirrhosis, and aflatoxin, not liver flukes.",
+        "c": "Gallbladder smooth muscle rarely gives rise to cancer. Gallbladder adenocarcinoma arises from its epithelium and is linked to gallstones.",
+        "d": "Pancreatic cancer is most often ductal adenocarcinoma linked to smoking. A tumor at the liver hilum with dilated intrahepatic ducts fits a bile duct origin.",
+        "e": "Stellate cells drive liver fibrosis by making collagen but are not the origin of a fluke-associated carcinoma."
+      },
+      "sources": [
+        {
+          "title": "Kim EM, Hong ST. Clonorchis sinensis and Cholangiocarcinoma. J Korean Med Sci 2025 (PubMed 40296827)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40296827/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 34 Clonorchis sinensis and Opisthorchis spp., pp. 405-409"
+        }
+      ]
+    },
+    {
+      "id": "micro-echinococcus-hydatid-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Gastrointestinal",
+      "topic": "Echinococcus granulosus: hydatid cyst",
+      "difficulty": 2,
+      "stem": "A 38-year-old woman who grew up on a sheep farm in Peru comes to the physician because of 6 months of dull right upper quadrant pain. The farm kept several herding dogs. Examination shows a smooth, enlarged liver. Ultrasound shows a 10-cm cyst in the right lobe containing many smaller daughter cysts. Serology for Echinococcus antibodies is positive. Percutaneous drainage is planned.",
+      "leadIn": "Leakage of cyst fluid during the procedure puts this patient at greatest immediate risk for which of the following?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anaphylactic shock"
+        },
+        {
+          "id": "b",
+          "text": "Disseminated intravascular coagulation from endotoxin"
+        },
+        {
+          "id": "c",
+          "text": "Fulminant hepatic failure"
+        },
+        {
+          "id": "d",
+          "text": "Acute pancreatitis"
+        },
+        {
+          "id": "e",
+          "text": "Septic shock from gram-negative bacteremia"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Answer: anaphylaxis. Why: Echinococcus granulosus adults live in dogs. Sheep and humans are intermediate hosts after swallowing eggs from dog feces. The larval stage forms a slow-growing hydatid cyst, most often in the liver. The cyst fluid is highly antigenic. If it spills into the peritoneum, it can trigger an immediate IgE-mediated anaphylactic reaction, and the protoscolices it contains can seed new cysts. That is why drainage is done carefully, with albendazole cover and an agent that kills protoscolices. Trap: an amebic liver abscess is drained or treated without this risk, because it is not an antigen-filled cyst.",
+      "whyWrong": {
+        "b": "Hydatid fluid contains parasite antigens, not bacterial endotoxin, so the immediate danger is IgE-mediated, not endotoxin-driven DIC.",
+        "c": "A single cyst slowly displaces liver tissue. Spilling its fluid does not destroy enough liver to cause acute liver failure.",
+        "d": "Acute pancreatitis can follow a cyst rupturing into the biliary tree and blocking it, but it is not the immediate danger of fluid leaking during drainage.",
+        "e": "The cyst is not a bacterial abscess. Its contents are sterile parasite material unless it becomes secondarily infected."
+      },
+      "sources": [
+        {
+          "title": "Pakala T, Molina M, Wu GY. Hepatic Echinococcal Cysts: A Review. J Clin Transl Hepatol 2016 (PubMed 27047771)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047771/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 32 Juvenile Tapeworm Infections (Echinococcus granulosus), pp. 359-362"
+        }
+      ]
+    },
+    {
+      "id": "pharm-praziquantel-schistosomiasis-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Pharmacology",
+      "system": "Gastrointestinal",
+      "topic": "Schistosomiasis: praziquantel mechanism",
+      "difficulty": 2,
+      "stem": "A 24-year-old man who grew up near Lake Malawi comes to the physician because of 3 months of intermittent abdominal pain and blood in his stool. He swam in the lake often as a child. His spleen is enlarged. Ultrasound shows thickening around the portal veins. Stool microscopy shows large eggs with a prominent lateral spine. He is given a single-day oral course of the drug of choice.",
+      "leadIn": "This drug most likely kills the adult worms by which of the following mechanisms?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Blocking microtubule polymerization in intestinal cells of the worm"
+        },
+        {
+          "id": "b",
+          "text": "Opening glutamate-gated chloride channels in nerve cells of the worm"
+        },
+        {
+          "id": "c",
+          "text": "Increasing calcium influx across the tegument of the worm"
+        },
+        {
+          "id": "d",
+          "text": "Blocking acetylcholine receptors of the worm"
+        },
+        {
+          "id": "e",
+          "text": "Uncoupling oxidative phosphorylation in mitochondria of the worm"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Answer: praziquantel increases calcium influx across the tegument. Why: eggs with a lateral spine are Schistosoma mansoni. Cercariae from freshwater snails penetrate the skin. Adult worms live in the mesenteric veins, and eggs trapped in the liver cause granulomas and periportal (Symmers pipestem) fibrosis with portal hypertension. Praziquantel is the drug of choice for schistosomes, other flukes, and tapeworms. It activates a calcium channel (TRPM) in the worm, causing a rush of calcium, spastic paralysis, and damage to the tegument that exposes the worm to immune attack. Trap: praziquantel does not kill immature worms well, so treatment is repeated after an early infection.",
+      "whyWrong": {
+        "a": "Blocking microtubule polymerization by binding β-tubulin is how albendazole and mebendazole work.",
+        "b": "Opening glutamate-gated chloride channels is the mechanism of ivermectin, used for Strongyloides, onchocerciasis, and scabies.",
+        "d": "Blocking acetylcholine signaling is not how praziquantel works. Pyrantel acts at worm nicotinic receptors as an agonist, causing spastic paralysis of intestinal roundworms.",
+        "e": "Uncoupling oxidative phosphorylation is the mechanism of niclosamide, an older tapeworm drug, not the drug of choice for schistosomiasis."
+      },
+      "sources": [
+        {
+          "title": "Harder A. Activation of transient receptor potential channel Sm.TRPM_PZQ by PZQ, enhanced Ca++ influx, spastic paralysis, and tegumental disrupture. Parasitol Res 2020 (PubMed 32607709)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32607709/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 33 The Schistosomes, p. 397"
+        }
+      ]
+    },
+    {
+      "id": "heme-hookworm-anemia-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Pathology",
+      "system": "Blood & Lymphoreticular",
+      "topic": "Hookworm: iron deficiency anemia",
+      "difficulty": 1,
+      "stem": "An 8-year-old girl in rural Honduras is brought to a clinic because of fatigue and poor school performance for 6 months. She usually goes barefoot. Months ago, she had an itchy rash on her feet, followed by a brief dry cough. She is pale. Hemoglobin is 7.8 g/dL, mean corpuscular volume is 64 μm³, and eosinophils are 14%. Stool examination shows thin-shelled, oval eggs.",
+      "leadIn": "Which of the following is the most likely mechanism of this patient's anemia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Competitive uptake of vitamin B12 by the worm"
+        },
+        {
+          "id": "b",
+          "text": "Intravascular hemolysis of infected red blood cells"
+        },
+        {
+          "id": "c",
+          "text": "Bone marrow replacement by parasites"
+        },
+        {
+          "id": "d",
+          "text": "Chronic intestinal blood loss from worm feeding"
+        },
+        {
+          "id": "e",
+          "text": "Hypersplenism from portal hypertension"
+        }
+      ],
+      "answer": "d",
+      "explanation": "Answer: chronic blood loss in the gut. Why: hookworm larvae (Necator americanus, Ancylostoma duodenale) in soil penetrate bare skin, causing an itchy rash. They travel to the lungs (a brief cough), are swallowed, and attach to the small-bowel wall. Adult worms feed on blood and secrete anticoagulants, so the host loses blood slowly for years. The result is microcytic, iron deficiency anemia, which in children impairs growth and learning. Treatment is albendazole or mebendazole plus iron. Trap: the fish tapeworm also causes anemia, but by taking up vitamin B12, which makes the cells macrocytic.",
+      "whyWrong": {
+        "a": "Taking up vitamin B12 is how Diphyllobothrium latum (fish tapeworm) causes anemia. That anemia is macrocytic, not microcytic.",
+        "b": "Hemolysis of infected red cells occurs in malaria and babesiosis, which are blood parasites, not intestinal worms.",
+        "c": "Bone marrow involvement by amastigotes occurs in visceral leishmaniasis, which causes pancytopenia, not isolated microcytic anemia.",
+        "e": "Hypersplenism from portal hypertension occurs in schistosomiasis due to S. mansoni, not hookworm."
+      },
+      "sources": [
+        {
+          "title": "Loukas A et al. Hookworm infection. Nat Rev Dis Primers 2016 (PubMed 27929101)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27929101/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 19 The Hookworms, pp. 215-221"
+        }
+      ]
+    },
+    {
+      "id": "heme-diphyllobothrium-b12-001",
+      "exams": [
+        "usmle-step1",
+        "nbme"
+      ],
+      "discipline": "Microbiology",
+      "system": "Blood & Lymphoreticular",
+      "topic": "Diphyllobothrium latum: vitamin B12 deficiency",
+      "difficulty": 2,
+      "stem": "A 52-year-old woman from northern Minnesota comes to the physician because of 4 months of fatigue and tingling in both feet. She often eats raw or lightly smoked lake fish that she catches herself. She follows a regular diet that includes meat and dairy. Examination shows decreased vibration sense in both feet. Hemoglobin is 9.2 g/dL, and mean corpuscular volume is 112 μm³. A blood smear shows hypersegmented neutrophils. Stool examination shows operculated eggs.",
+      "leadIn": "Which of the following best explains this patient's anemia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antibodies against gastric parietal cells"
+        },
+        {
+          "id": "b",
+          "text": "Bacterial overgrowth in a blind loop"
+        },
+        {
+          "id": "c",
+          "text": "Inadequate dietary folate intake"
+        },
+        {
+          "id": "d",
+          "text": "Destruction of the terminal ileum by granulomas"
+        },
+        {
+          "id": "e",
+          "text": "Uptake of vitamin B12 by a tapeworm in the gut"
+        }
+      ],
+      "answer": "e",
+      "explanation": "Answer: the tapeworm takes up vitamin B12. Why: Diphyllobothrium latum (the fish tapeworm) is acquired by eating raw or undercooked freshwater fish. It grows to many meters in the small intestine. The worm has a strong affinity for vitamin B12 and absorbs it before the host can, which can cause megaloblastic anemia with hypersegmented neutrophils and nerve damage (loss of vibration sense). Treatment is praziquantel plus B12. Trap: folate deficiency also causes macrocytic anemia, but it does not cause neurologic signs.",
+      "whyWrong": {
+        "a": "Antibodies against parietal cells cause pernicious anemia, an autoimmune cause of B12 deficiency. Operculated eggs and raw fish point to a tapeworm instead.",
+        "b": "Bacterial overgrowth after surgery can use up B12, but she has had no bowel surgery, and it would not produce eggs in stool.",
+        "c": "Folate deficiency causes macrocytic anemia without neurologic signs, and her diet is not deficient.",
+        "d": "Granulomas destroying the terminal ileum describe Crohn disease. She has no diarrhea, abdominal pain, or other signs of it."
+      },
+      "sources": [
+        {
+          "title": "Craig P, Ito A. Intestinal cestodes. Curr Opin Infect Dis 2007 (PubMed 17762788)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17762788/"
+        },
+        {
+          "title": "Tsang HF et al. Molecular Identification of Dibothriocephalus nihonkaiense Infection Using Nanopore Sequencing: A Case Report and Literature Review. Diagnostics (Basel) 2024 (PubMed 39767232)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39767232/"
+        },
+        {
+          "title": "Despommier et al., Parasitic Diseases 7th ed., ch. 30 Diphyllobothrium latum, p. 343"
+        }
+      ]
     }
   ]
 }
