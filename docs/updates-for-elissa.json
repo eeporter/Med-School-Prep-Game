@@ -1,0 +1,691 @@
+{
+  "about": "Files Emily keeps up to date in Elissa's Handoff documentation folder. Her Claude reads this at the start of each chat (UPDATE CHECK in START HERE) and copies any file whose version changed. Built by scripts/build-elissa-updates.mjs; do not edit by hand.",
+  "kit": "1.9",
+  "files": [
+    {
+      "from": "docs/START-HERE.md",
+      "to": [
+        "START HERE - Claude read this first.md",
+        "CLAUDE.md"
+      ],
+      "kind": "kit",
+      "version": "e6c4ec147697",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/docs/START-HERE.md"
+    },
+    {
+      "from": "docs/claude-prompts.md",
+      "to": [
+        "claude-prompts-for-elissa.md"
+      ],
+      "kind": "kit",
+      "version": "2e813375774a",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/docs/claude-prompts.md"
+    },
+    {
+      "from": "study-guides/01-acid-base.md",
+      "to": [
+        "study-guides/01-acid-base.md"
+      ],
+      "kind": "guide",
+      "version": "8b1f3ff14f2a",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/01-acid-base.md"
+    },
+    {
+      "from": "study-guides/02-renal-formulas.md",
+      "to": [
+        "study-guides/02-renal-formulas.md"
+      ],
+      "kind": "guide",
+      "version": "bb8cf43c12ec",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/02-renal-formulas.md"
+    },
+    {
+      "from": "study-guides/03-ace-inhibitors-renal-artery-stenosis.md",
+      "to": [
+        "study-guides/03-ace-inhibitors-renal-artery-stenosis.md"
+      ],
+      "kind": "guide",
+      "version": "655a4faa4a96",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/03-ace-inhibitors-renal-artery-stenosis.md"
+    },
+    {
+      "from": "study-guides/04-iga-nephropathy.md",
+      "to": [
+        "study-guides/04-iga-nephropathy.md"
+      ],
+      "kind": "guide",
+      "version": "79951eeef503",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/04-iga-nephropathy.md"
+    },
+    {
+      "from": "study-guides/05-secondary-hypertension.md",
+      "to": [
+        "study-guides/05-secondary-hypertension.md"
+      ],
+      "kind": "guide",
+      "version": "b2b858d573ab",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/05-secondary-hypertension.md"
+    },
+    {
+      "from": "study-guides/06-heart-failure-and-shock.md",
+      "to": [
+        "study-guides/06-heart-failure-and-shock.md"
+      ],
+      "kind": "guide",
+      "version": "0bd49a71cc6c",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/06-heart-failure-and-shock.md"
+    },
+    {
+      "from": "study-guides/07-sglt2-inhibitors-and-statins.md",
+      "to": [
+        "study-guides/07-sglt2-inhibitors-and-statins.md"
+      ],
+      "kind": "guide",
+      "version": "de1fcee7a62c",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/07-sglt2-inhibitors-and-statins.md"
+    },
+    {
+      "from": "study-guides/08-congenital-adrenal-hyperplasia.md",
+      "to": [
+        "study-guides/08-congenital-adrenal-hyperplasia.md"
+      ],
+      "kind": "guide",
+      "version": "b3397c0124a3",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/08-congenital-adrenal-hyperplasia.md"
+    },
+    {
+      "from": "study-guides/09-men-syndromes.md",
+      "to": [
+        "study-guides/09-men-syndromes.md"
+      ],
+      "kind": "guide",
+      "version": "2e478b347107",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/09-men-syndromes.md"
+    },
+    {
+      "from": "study-guides/10-hypothyroidism-and-adrenal-insufficiency.md",
+      "to": [
+        "study-guides/10-hypothyroidism-and-adrenal-insufficiency.md"
+      ],
+      "kind": "guide",
+      "version": "7a83d12ce621",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/10-hypothyroidism-and-adrenal-insufficiency.md"
+    },
+    {
+      "from": "study-guides/11-biostats-risk-and-survival.md",
+      "to": [
+        "study-guides/11-biostats-risk-and-survival.md"
+      ],
+      "kind": "guide",
+      "version": "2a36459c9ced",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/11-biostats-risk-and-survival.md"
+    },
+    {
+      "from": "study-guides/12-pfts-obstructive-vs-restrictive.md",
+      "to": [
+        "study-guides/12-pfts-obstructive-vs-restrictive.md"
+      ],
+      "kind": "guide",
+      "version": "4e8c3b505c14",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/12-pfts-obstructive-vs-restrictive.md"
+    },
+    {
+      "from": "study-guides/13-antimicrobial-mechanisms-and-resistance.md",
+      "to": [
+        "study-guides/13-antimicrobial-mechanisms-and-resistance.md"
+      ],
+      "kind": "guide",
+      "version": "5618ed365aa0",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/13-antimicrobial-mechanisms-and-resistance.md"
+    },
+    {
+      "from": "study-guides/14-q-fever-tb-klebsiella.md",
+      "to": [
+        "study-guides/14-q-fever-tb-klebsiella.md"
+      ],
+      "kind": "guide",
+      "version": "6f4ff0f70bbb",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/14-q-fever-tb-klebsiella.md"
+    },
+    {
+      "from": "study-guides/15-pemphigus-pemphigoid-mycophenolate.md",
+      "to": [
+        "study-guides/15-pemphigus-pemphigoid-mycophenolate.md"
+      ],
+      "kind": "guide",
+      "version": "a1ec3f721ca8",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/15-pemphigus-pemphigoid-mycophenolate.md"
+    },
+    {
+      "from": "study-guides/16-lesion-localization-umn-lmn.md",
+      "to": [
+        "study-guides/16-lesion-localization-umn-lmn.md"
+      ],
+      "kind": "guide",
+      "version": "d1093ef1a8ce",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/16-lesion-localization-umn-lmn.md"
+    },
+    {
+      "from": "study-guides/17-delirium-in-elderly.md",
+      "to": [
+        "study-guides/17-delirium-in-elderly.md"
+      ],
+      "kind": "guide",
+      "version": "a43f0f33f599",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/17-delirium-in-elderly.md"
+    },
+    {
+      "from": "study-guides/18-gi-mucosal-protection-and-fobt.md",
+      "to": [
+        "study-guides/18-gi-mucosal-protection-and-fobt.md"
+      ],
+      "kind": "guide",
+      "version": "963ef250c343",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/18-gi-mucosal-protection-and-fobt.md"
+    },
+    {
+      "from": "study-guides/19-pediatric-respiratory-distress-and-chest-trauma.md",
+      "to": [
+        "study-guides/19-pediatric-respiratory-distress-and-chest-trauma.md"
+      ],
+      "kind": "guide",
+      "version": "cd440e482502",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/19-pediatric-respiratory-distress-and-chest-trauma.md"
+    },
+    {
+      "from": "study-guides/20-jaundice-and-biliary-disease.md",
+      "to": [
+        "study-guides/20-jaundice-and-biliary-disease.md"
+      ],
+      "kind": "guide",
+      "version": "a8ced7bb7a87",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/20-jaundice-and-biliary-disease.md"
+    },
+    {
+      "from": "study-guides/21-steroid-and-thyroid-hormone-synthesis.md",
+      "to": [
+        "study-guides/21-steroid-and-thyroid-hormone-synthesis.md"
+      ],
+      "kind": "guide",
+      "version": "9cf6120f98b9",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/21-steroid-and-thyroid-hormone-synthesis.md"
+    },
+    {
+      "from": "study-guides/22-intracranial-hemorrhage-and-herniation.md",
+      "to": [
+        "study-guides/22-intracranial-hemorrhage-and-herniation.md"
+      ],
+      "kind": "guide",
+      "version": "ef09224026ed",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/22-intracranial-hemorrhage-and-herniation.md"
+    },
+    {
+      "from": "study-guides/23-stroke-syndromes-and-tia.md",
+      "to": [
+        "study-guides/23-stroke-syndromes-and-tia.md"
+      ],
+      "kind": "guide",
+      "version": "2470aa2fc511",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/23-stroke-syndromes-and-tia.md"
+    },
+    {
+      "from": "study-guides/24-antiseizure-drugs.md",
+      "to": [
+        "study-guides/24-antiseizure-drugs.md"
+      ],
+      "kind": "guide",
+      "version": "2058a8b854b5",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/24-antiseizure-drugs.md"
+    },
+    {
+      "from": "study-guides/25-neurodegenerative-disease-and-guillain-barre.md",
+      "to": [
+        "study-guides/25-neurodegenerative-disease-and-guillain-barre.md"
+      ],
+      "kind": "guide",
+      "version": "d86b19062b2d",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/25-neurodegenerative-disease-and-guillain-barre.md"
+    },
+    {
+      "from": "study-guides/26-demyelinating-and-neuromuscular-junction-disease.md",
+      "to": [
+        "study-guides/26-demyelinating-and-neuromuscular-junction-disease.md"
+      ],
+      "kind": "guide",
+      "version": "3972af7eb517",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/26-demyelinating-and-neuromuscular-junction-disease.md"
+    },
+    {
+      "from": "study-guides/27-cranial-nerve-palsies-and-brainstem-syndromes.md",
+      "to": [
+        "study-guides/27-cranial-nerve-palsies-and-brainstem-syndromes.md"
+      ],
+      "kind": "guide",
+      "version": "40a1053670a3",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/27-cranial-nerve-palsies-and-brainstem-syndromes.md"
+    },
+    {
+      "from": "study-guides/28-brain-tumors.md",
+      "to": [
+        "study-guides/28-brain-tumors.md"
+      ],
+      "kind": "guide",
+      "version": "6276e89b1389",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/28-brain-tumors.md"
+    },
+    {
+      "from": "study-guides/29-vertigo-and-hearing-loss.md",
+      "to": [
+        "study-guides/29-vertigo-and-hearing-loss.md"
+      ],
+      "kind": "guide",
+      "version": "ea9ac7195ba7",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/29-vertigo-and-hearing-loss.md"
+    },
+    {
+      "from": "study-guides/30-neural-tube-defects-and-brain-malformations.md",
+      "to": [
+        "study-guides/30-neural-tube-defects-and-brain-malformations.md"
+      ],
+      "kind": "guide",
+      "version": "39ce83d6d607",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/30-neural-tube-defects-and-brain-malformations.md"
+    },
+    {
+      "from": "study-guides/31-meninges-csf-and-lumbar-puncture.md",
+      "to": [
+        "study-guides/31-meninges-csf-and-lumbar-puncture.md"
+      ],
+      "kind": "guide",
+      "version": "ba39de3a2af4",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/31-meninges-csf-and-lumbar-puncture.md"
+    },
+    {
+      "from": "study-guides/32-headaches-and-fever-vs-heatstroke.md",
+      "to": [
+        "study-guides/32-headaches-and-fever-vs-heatstroke.md"
+      ],
+      "kind": "guide",
+      "version": "edf1047ea5c3",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/32-headaches-and-fever-vs-heatstroke.md"
+    },
+    {
+      "from": "study-guides/33-enzyme-deficiencies-sugars-glycogen-fatty-acids.md",
+      "to": [
+        "study-guides/33-enzyme-deficiencies-sugars-glycogen-fatty-acids.md"
+      ],
+      "kind": "guide",
+      "version": "34d9a9ed35e5",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/33-enzyme-deficiencies-sugars-glycogen-fatty-acids.md"
+    },
+    {
+      "from": "study-guides/34-enzyme-deficiencies-lysosomal-and-peroxisomal.md",
+      "to": [
+        "study-guides/34-enzyme-deficiencies-lysosomal-and-peroxisomal.md"
+      ],
+      "kind": "guide",
+      "version": "a6f9b37b3e5e",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/34-enzyme-deficiencies-lysosomal-and-peroxisomal.md"
+    },
+    {
+      "from": "study-guides/35-enzyme-deficiencies-urea-cycle-amino-acids-purines.md",
+      "to": [
+        "study-guides/35-enzyme-deficiencies-urea-cycle-amino-acids-purines.md"
+      ],
+      "kind": "guide",
+      "version": "1a9be02101b4",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/35-enzyme-deficiencies-urea-cycle-amino-acids-purines.md"
+    },
+    {
+      "from": "study-guides/36-menstrual-cycle-pregnancy-physiology-prenatal-screening.md",
+      "to": [
+        "study-guides/36-menstrual-cycle-pregnancy-physiology-prenatal-screening.md"
+      ],
+      "kind": "guide",
+      "version": "665d28fe258b",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/36-menstrual-cycle-pregnancy-physiology-prenatal-screening.md"
+    },
+    {
+      "from": "study-guides/37-pregnancy-complications.md",
+      "to": [
+        "study-guides/37-pregnancy-complications.md"
+      ],
+      "kind": "guide",
+      "version": "028a06dc136e",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/37-pregnancy-complications.md"
+    },
+    {
+      "from": "study-guides/38-bleeding-and-clotting-disorders.md",
+      "to": [
+        "study-guides/38-bleeding-and-clotting-disorders.md"
+      ],
+      "kind": "guide",
+      "version": "8ec622a829b7",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/38-bleeding-and-clotting-disorders.md"
+    },
+    {
+      "from": "study-guides/39-anemia-basics-microcytic-macrocytic-porphyria.md",
+      "to": [
+        "study-guides/39-anemia-basics-microcytic-macrocytic-porphyria.md"
+      ],
+      "kind": "guide",
+      "version": "ce4649e265b9",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/39-anemia-basics-microcytic-macrocytic-porphyria.md"
+    },
+    {
+      "from": "study-guides/40-anemia-hemolytic-and-marrow-failure.md",
+      "to": [
+        "study-guides/40-anemia-hemolytic-and-marrow-failure.md"
+      ],
+      "kind": "guide",
+      "version": "db5487c3675d",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/40-anemia-hemolytic-and-marrow-failure.md"
+    },
+    {
+      "from": "study-guides/41-leukemia-lymphoma-myeloma.md",
+      "to": [
+        "study-guides/41-leukemia-lymphoma-myeloma.md"
+      ],
+      "kind": "guide",
+      "version": "5175520bd3ff",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/41-leukemia-lymphoma-myeloma.md"
+    },
+    {
+      "from": "study-guides/42-anticoagulant-antiplatelet-thrombolytic-drugs.md",
+      "to": [
+        "study-guides/42-anticoagulant-antiplatelet-thrombolytic-drugs.md"
+      ],
+      "kind": "guide",
+      "version": "dbacaff303b7",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/42-anticoagulant-antiplatelet-thrombolytic-drugs.md"
+    },
+    {
+      "from": "study-guides/43-cancer-drugs.md",
+      "to": [
+        "study-guides/43-cancer-drugs.md"
+      ],
+      "kind": "guide",
+      "version": "5ee98dac7dab",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/43-cancer-drugs.md"
+    },
+    {
+      "from": "study-guides/44-burns-skin-cancer-pigment.md",
+      "to": [
+        "study-guides/44-burns-skin-cancer-pigment.md"
+      ],
+      "kind": "guide",
+      "version": "869b81366f94",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/44-burns-skin-cancer-pigment.md"
+    },
+    {
+      "from": "study-guides/45-rashes-blisters-hair.md",
+      "to": [
+        "study-guides/45-rashes-blisters-hair.md"
+      ],
+      "kind": "guide",
+      "version": "634d5997d143",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/45-rashes-blisters-hair.md"
+    },
+    {
+      "from": "study-guides/46-acne-skin-infections-hives.md",
+      "to": [
+        "study-guides/46-acne-skin-infections-hives.md"
+      ],
+      "kind": "guide",
+      "version": "d1b727cb72a8",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/46-acne-skin-infections-hives.md"
+    },
+    {
+      "from": "study-guides/47-depression-bipolar-grief.md",
+      "to": [
+        "study-guides/47-depression-bipolar-grief.md"
+      ],
+      "kind": "guide",
+      "version": "768fb7cf01c8",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/47-depression-bipolar-grief.md"
+    },
+    {
+      "from": "study-guides/48-anxiety-ocd-trauma.md",
+      "to": [
+        "study-guides/48-anxiety-ocd-trauma.md"
+      ],
+      "kind": "guide",
+      "version": "a70766d262b3",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/48-anxiety-ocd-trauma.md"
+    },
+    {
+      "from": "study-guides/49-somatic-factitious-dissociative.md",
+      "to": [
+        "study-guides/49-somatic-factitious-dissociative.md"
+      ],
+      "kind": "guide",
+      "version": "e9832f334127",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/49-somatic-factitious-dissociative.md"
+    },
+    {
+      "from": "study-guides/50-eating-elimination.md",
+      "to": [
+        "study-guides/50-eating-elimination.md"
+      ],
+      "kind": "guide",
+      "version": "209b3d840475",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/50-eating-elimination.md"
+    },
+    {
+      "from": "study-guides/51-schizophrenia-psychosis-antipsychotics.md",
+      "to": [
+        "study-guides/51-schizophrenia-psychosis-antipsychotics.md"
+      ],
+      "kind": "guide",
+      "version": "e5df179feb1d",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/51-schizophrenia-psychosis-antipsychotics.md"
+    },
+    {
+      "from": "study-guides/52-personality-disorders.md",
+      "to": [
+        "study-guides/52-personality-disorders.md"
+      ],
+      "kind": "guide",
+      "version": "3c14594f2561",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/52-personality-disorders.md"
+    },
+    {
+      "from": "study-guides/53-substance-use-intoxication-withdrawal.md",
+      "to": [
+        "study-guides/53-substance-use-intoxication-withdrawal.md"
+      ],
+      "kind": "guide",
+      "version": "58699c41b707",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/53-substance-use-intoxication-withdrawal.md"
+    },
+    {
+      "from": "study-guides/54-child-psychiatry-neurodevelopmental-disruptive.md",
+      "to": [
+        "study-guides/54-child-psychiatry-neurodevelopmental-disruptive.md"
+      ],
+      "kind": "guide",
+      "version": "0663b0123729",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/54-child-psychiatry-neurodevelopmental-disruptive.md"
+    },
+    {
+      "from": "study-guides/55-sleep-disorders.md",
+      "to": [
+        "study-guides/55-sleep-disorders.md"
+      ],
+      "kind": "guide",
+      "version": "08ebbfd38347",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/55-sleep-disorders.md"
+    },
+    {
+      "from": "study-guides/56-ethics-communication-skills.md",
+      "to": [
+        "study-guides/56-ethics-communication-skills.md"
+      ],
+      "kind": "guide",
+      "version": "19ef1e98f718",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/56-ethics-communication-skills.md"
+    },
+    {
+      "from": "study-guides/57-human-development.md",
+      "to": [
+        "study-guides/57-human-development.md"
+      ],
+      "kind": "guide",
+      "version": "682cf90b0094",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/57-human-development.md"
+    },
+    {
+      "from": "study-guides/58-female-reproductive-pathology.md",
+      "to": [
+        "study-guides/58-female-reproductive-pathology.md"
+      ],
+      "kind": "guide",
+      "version": "2957e08edddc",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/58-female-reproductive-pathology.md"
+    },
+    {
+      "from": "study-guides/59-male-reproductive-contraception-fibroids.md",
+      "to": [
+        "study-guides/59-male-reproductive-contraception-fibroids.md"
+      ],
+      "kind": "guide",
+      "version": "840e22c7603f",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/59-male-reproductive-contraception-fibroids.md"
+    },
+    {
+      "from": "study-guides/60-breast-pathology.md",
+      "to": [
+        "study-guides/60-breast-pathology.md"
+      ],
+      "kind": "guide",
+      "version": "47f84b070975",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/60-breast-pathology.md"
+    },
+    {
+      "from": "study-guides/61-parasites.md",
+      "to": [
+        "study-guides/61-parasites.md"
+      ],
+      "kind": "guide",
+      "version": "e30f75a9955e",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/61-parasites.md"
+    },
+    {
+      "from": "study-guides/62-gram-positive-cocci.md",
+      "to": [
+        "study-guides/62-gram-positive-cocci.md"
+      ],
+      "kind": "guide",
+      "version": "631a8269341e",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/62-gram-positive-cocci.md"
+    },
+    {
+      "from": "study-guides/63-gram-positive-rods.md",
+      "to": [
+        "study-guides/63-gram-positive-rods.md"
+      ],
+      "kind": "guide",
+      "version": "8c8224080f88",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/63-gram-positive-rods.md"
+    },
+    {
+      "from": "study-guides/64-neisseria-haemophilus-pertussis-zoonoses.md",
+      "to": [
+        "study-guides/64-neisseria-haemophilus-pertussis-zoonoses.md"
+      ],
+      "kind": "guide",
+      "version": "fc14c99490e5",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/64-neisseria-haemophilus-pertussis-zoonoses.md"
+    },
+    {
+      "from": "study-guides/65-gut-gram-negative-bacteria.md",
+      "to": [
+        "study-guides/65-gut-gram-negative-bacteria.md"
+      ],
+      "kind": "guide",
+      "version": "900a38e9da10",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/65-gut-gram-negative-bacteria.md"
+    },
+    {
+      "from": "study-guides/66-spirochetes-and-intracellular-bacteria.md",
+      "to": [
+        "study-guides/66-spirochetes-and-intracellular-bacteria.md"
+      ],
+      "kind": "guide",
+      "version": "37767ae4fbba",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/66-spirochetes-and-intracellular-bacteria.md"
+    },
+    {
+      "from": "study-guides/67-twins-preterm-labor-prom-postterm.md",
+      "to": [
+        "study-guides/67-twins-preterm-labor-prom-postterm.md"
+      ],
+      "kind": "guide",
+      "version": "6e95c2be9200",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/67-twins-preterm-labor-prom-postterm.md"
+    },
+    {
+      "from": "study-guides/68-labor-delivery-fetal-monitoring.md",
+      "to": [
+        "study-guides/68-labor-delivery-fetal-monitoring.md"
+      ],
+      "kind": "guide",
+      "version": "44b1a62e874a",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/68-labor-delivery-fetal-monitoring.md"
+    },
+    {
+      "from": "study-guides/69-eye-disorders.md",
+      "to": [
+        "study-guides/69-eye-disorders.md"
+      ],
+      "kind": "guide",
+      "version": "4eef644ebe13",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/69-eye-disorders.md"
+    },
+    {
+      "from": "study-guides/70-pharmacokinetics-pharmacodynamics.md",
+      "to": [
+        "study-guides/70-pharmacokinetics-pharmacodynamics.md"
+      ],
+      "kind": "guide",
+      "version": "a560e84b537b",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/70-pharmacokinetics-pharmacodynamics.md"
+    },
+    {
+      "from": "study-guides/71-autonomic-drugs-and-toxicology.md",
+      "to": [
+        "study-guides/71-autonomic-drugs-and-toxicology.md"
+      ],
+      "kind": "guide",
+      "version": "92d6348e9d9d",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/71-autonomic-drugs-and-toxicology.md"
+    },
+    {
+      "from": "study-guides/72-general-pathology-and-cancer-basics.md",
+      "to": [
+        "study-guides/72-general-pathology-and-cancer-basics.md"
+      ],
+      "kind": "guide",
+      "version": "ea8115dd4248",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/72-general-pathology-and-cancer-basics.md"
+    },
+    {
+      "from": "study-guides/73-neurology-odds-and-ends.md",
+      "to": [
+        "study-guides/73-neurology-odds-and-ends.md"
+      ],
+      "kind": "guide",
+      "version": "c2af46db0eb2",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/73-neurology-odds-and-ends.md"
+    },
+    {
+      "from": "study-guides/README.md",
+      "to": [
+        "study-guides/README.md"
+      ],
+      "kind": "guide",
+      "version": "4c29a1a56505",
+      "url": "https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/study-guides/README.md"
+    }
+  ]
+}
