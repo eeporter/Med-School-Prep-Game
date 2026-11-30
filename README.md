@@ -48,6 +48,10 @@ npm test           # unit tests (Node 20+)
 
 CI runs both on every push and pull request.
 
+## Sending files to Elissa's Claude
+
+Elissa's own Claude copies the prompt kit (`docs/START-HERE.md`, `docs/claude-prompts.md`), every study guide and every file in `for-elissa/` into her Handoff documentation folder at the start of each chat (UPDATE CHECK in START HERE). To send her a file, follow `for-elissa/README.md`: add the text file, run `npm run updates`, and open a pull request. Course PDFs never go in this repository; they go in the shared Google Drive documents folder.
+
 ## License
 
 Code: MIT. Question content: CC BY 4.0. See [LICENSE](LICENSE).

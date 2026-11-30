@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildList, ROOT, LIST_PATH } from '../scripts/build-elissa-updates.mjs';
+import { buildList, ROOT, LIST_PATH, HER_OWN } from '../scripts/build-elissa-updates.mjs';
 
 const { list, text, problems } = buildList();
 const saved = readFileSync(new URL(`../${LIST_PATH}`, import.meta.url), 'utf8');
@@ -26,7 +26,8 @@ test('the list carries the kit, every study guide and the files in for-elissa', 
 
 test('her own files are never in the list', () => {
   const to = list.files.flatMap((f) => f.to);
-  for (const own of ['struggle-log.md', 'setup-progress.md', 'kit-sync.md', 'question-requests-waiting.md']) {
+  assert.ok(HER_OWN.includes('audit/findings.md'));
+  for (const own of HER_OWN) {
     assert.ok(!to.includes(own), own);
   }
   for (const f of list.files) {
@@ -49,6 +50,10 @@ test('START HERE points at the list and the kit carries the same START HERE text
   assert.match(kit, /UPDATE CHECK FIRST/);
   const body = startHere.split('\n').slice(2).join('\n').trim();
   assert.ok(kit.includes(body), 'the Setup guide box in claude-prompts.md must match docs/START-HERE.md');
+});
+
+test('START HERE names every one of her own files as never touched', () => {
+  for (const own of HER_OWN) assert.ok(startHere.includes(own.replace(/^audit\//, '')), own);
 });
 
 test('the list never names a private email address', () => {

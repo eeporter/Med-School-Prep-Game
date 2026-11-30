@@ -27,6 +27,13 @@ const RAW = 'https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/mai
 export const TEXT_TYPES = new Set(['.md', '.txt', '.csv', '.json']);
 export const MAX_BYTES = 512 * 1024;
 
+// Files in her folder that only her own chats write. The list never names
+// them, so an update can never overwrite her logs.
+export const HER_OWN = [
+  'struggle-log.md', 'setup-progress.md', 'kit-sync.md', 'question-requests-waiting.md',
+  'audit/findings.md', 'audit/coverage-tracker.md', 'audit/game-coverage.md', 'audit/recent-changes-register.md',
+];
+
 // The prompt kit itself, under the names her folder uses.
 const KIT = [
   { from: 'docs/START-HERE.md', to: ['START HERE - Claude read this first.md', 'CLAUDE.md'] },
@@ -83,6 +90,11 @@ export function buildList(root = ROOT) {
       const inside = posix(relative(dir, full));
       if (f.dir === 'for-elissa' && inside === 'README.md') continue; // explains the folder to Emily's Claude
       add(posix(relative(root, full)), [f.as ? `${f.as}/${inside}` : inside], f.kind);
+    }
+  }
+  for (const f of files) {
+    for (const to of f.to) {
+      if (HER_OWN.includes(to)) problems.push(`${f.from}: would overwrite ${to}, which only Elissa's own chats write`);
     }
   }
   const seen = new Map();
