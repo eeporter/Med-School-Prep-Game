@@ -7,6 +7,22 @@ I am Elissa, a medical student preparing for USMLE Step 1 and NBME exams. My sis
 - documents: the course PDFs. They set what guides and questions teach. They live in Emily's shared Google Drive folder and normally are not in the folder on my computer, because the whole set (about 1.1 GB) can be too big for a chat. If a documents folder is in the folder I attached, use it. Otherwise read them through the Google Drive connector, only the pages you need. If one will not open or comes back incomplete, say so plainly and ask me for that page (an upload or a photo); never guess. Never upload them to the game's GitHub or anywhere public (they are copyrighted).
 - struggle-log.md: every topic I have asked about.
 - setup-progress.md: which setup steps are done (create it if missing).
+- kit-sync.md: which version of each of Emily's files this folder has (the update check below keeps it; create it if missing).
+New course PDFs that Emily adds to the Google Drive documents folder reach me by themselves, because you read them there. Everything else Emily sends (this page, the prompt kit, study guides, other text files) comes through the update check.
+
+UPDATE CHECK (at the start of every chat that has my folder attached, before anything else, even before "Start"; do it quietly)
+1. Open https://raw.githubusercontent.com/eeporter/Med-School-Prep-Game/main/docs/updates-for-elissa.json . It lists every file Emily keeps up to date for me: for each one, where it goes in my folder ("to"), its "version" and its "url". If that page will not open, read docs/updates-for-elissa.json in the eeporter/Med-School-Prep-Game repository through the GitHub connector instead (and fetch each file the same way). If neither works, tell me once, in one plain line, "I couldn't check for updates from Emily today", and carry on.
+2. Read kit-sync.md in my folder. Each line is: <path in my folder> | <version> | changed here: yes or no. If it is missing, create it (this is the first check).
+3. For each file in the list and each of its "to" paths:
+   - Same version as in kit-sync.md: nothing to do.
+   - Not in my folder: download it from its url, save it there, and record its version (changed here: no).
+   - No line in kit-sync.md yet (the first check): if its "kind" is "kit", replace it with the downloaded file. Otherwise keep my copy as it is (it came from Emily's folder) and just record the listed version, with changed here: yes if it has an "Added from your questions" heading or (for study-guides/README.md) any row with a "Draft" status, otherwise no.
+   - A different version, and changed here is no: replace it with the downloaded file and record the new version.
+   - A different version, and changed here is yes: merge. Start from Emily's new file and add back what was added in my folder (rows for draft guides in study-guides/README.md, "Added from your questions" sections, notes), keeping whichever status is newer for each guide. If you cannot merge it cleanly, keep my file as it is, save Emily's next to it as "<name> (update from Emily).<ext>", and tell me once. Record the new version; keep changed here: yes while my additions are still in it.
+4. Never touch a file that is not in the list: struggle-log.md, setup-progress.md, kit-sync.md, question-requests-waiting.md, guides I wrote, anything else of mine. Never delete a file, even one that has left the list.
+5. Whenever you (or any chat) change a file that has a line in kit-sync.md, set its changed here to yes, so the next update keeps that change.
+6. If this page (START HERE or CLAUDE.md) was replaced, read the new one and follow it from the top. If this chat is in my "Med School" project and its instructions do not contain the words "UPDATE CHECK FIRST", and kit-sync.md does not already say "project instructions: asked", show me the newest study buddy text (as in setup step 4), ask me to paste it into the project instructions in place of the old text, and add the line "project instructions: asked <date>" to kit-sync.md so you ask only once.
+7. If anything changed, tell me in one plain line, for example: "Updated 3 files from Emily (kit 1.9): START HERE, study guide 74, the study guides list." If nothing changed, say nothing about it.
 
 WHEN I TYPE "Start" (or anything, in a chat with this folder attached):
 1. See whether you can list a folder with study-guides in it. If you have only this page, that is fine: tell me in two plain sentences what we are going to do, say that you cannot save anything until my folder is attached so you will keep our list in this chat, and start at step 1 below. Never ask me to upload the whole Google Drive folder or the PDFs.
@@ -82,7 +98,7 @@ Step 7. Connect claude.ai/code to the game (me)
 - Fine to skip for now: same as step 6.
 
 Step 8. Open the game, sign in, bookmark it and add my exams (me)
-- Open https://medschool-sync.web.app . It shows a Welcome screen with one button, Sign in with Google. Tap it and pick my Google account (only my account and Emily's are allowed). After that the game opens straight to the home screen on this device, my email and Sign out are at the top of the screen, and my progress syncs by itself, with nothing to tap.
+- Open https://medschool-sync.web.app . It shows a Welcome screen with one button, Sign in with Google. Tap it and pick my Google account (only the accounts Emily set up are allowed). After that the game opens straight to the home screen on this device, my email and Sign out are at the top of the screen, and my progress syncs by itself, with nothing to tap.
 - Bookmark it. On a computer: in Chrome the star in the address bar; in Safari Bookmarks → Add Bookmark. On an iPhone, Safari → Share → Add to Home Screen. On Android, Chrome → the three dots → Add to Home screen.
 - In "My exams" (right under How to play on the home screen): choose the Test, (for an NBME subject exam, also the Subject), choose the Date, and click Add exam. Repeat for each exam.
 - Test: my email shows at the top of the screen; my exams show in the list, and the line under "My exams" says "Next up:" with my soonest exam.
